@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Museum Maker</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h1>Virtual Museum</h1>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#create">Create Museum</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h2>Welcome to Virtual Museum Maker</h2>
+
+        <p>
+            Create your own digital museum and showcase
+            historical objects, memories, artwork and collections.
+        </p>
+
+        <a href="#create" class="btn">Create Your Museum</a>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+
+        <h2>Our Features</h2>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h3>Digital Exhibitions</h3>
+                <p>
+                    Display your collections and historical
+                    objects in a digital environment.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Photo Upload</h3>
+                <p>
+                    Upload pictures of your favourite objects,
+                    artwork and memories.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Easy Creation</h3>
+                <p>
+                    Create and manage your own museum
+                    with a simple interface.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Create Museum Section -->
+    <section id="create" class="create-section">
+
+        <h2>Create Your Museum</h2>
+
+        <form id="museumForm">
+
+            <label for="museumName">Museum Name</label>
+
+            <input
+                type="text"
+                id="museumName"
+                placeholder="Enter museum name"
+                required
+            >
+
+            <label for="museumDescription">Description</label>
+
+            <textarea
+                id="museumDescription"
+                placeholder="Enter museum description"
+                required
+            ></textarea>
+
+            <label for="museumImage">Upload Museum Images</label>
+
+            <input
+                type="file"
+                id="museumImage"
+                accept="image/*"
+                multiple
+            >
+
+            <label for="museumTheme">Choose Theme</label>
+
+            <select id="museumTheme">
+                <option value="blue">Blue Theme</option>
+                <option value="purple">Purple Theme</option>
+                <option value="green">Green Theme</option>
+                <option value="orange">Orange Theme</option>
+            </select>
+
+            <button type="submit" class="btn">
+                Create Museum
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Museum Gallery Section -->
+    <section id="gallery" class="gallery-section">
+
+        <h2>My Virtual Museums</h2>
+
+        <div id="museumContainer" class="museum-container">
+
+            <!-- Created museums will appear here using JavaScript -->
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; 2026 Virtual Museum Maker.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
